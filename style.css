@@ -1,0 +1,111 @@
+*{
+    margin:0px;
+    padding:0px;
+}
+.navbar{
+    background-color: palevioletred;
+    color:black;
+    padding:15px;
+    border-radius: 10px;
+    border-color: black;
+    border-width: 5px;
+    border-style: solid;
+    z-index: 1;
+}
+.container{
+    padding:10px;
+    display: inline;
+}
+.book{
+    width:30%;
+    background-color: palevioletred;
+    color:black;
+    border-radius: 30px;
+    padding-left: 15px;
+    margin: 30px;
+    padding-bottom: 10px;
+    z-index: 1;
+    display: inline-block;
+    
+}
+.book h2{
+    color:black;
+}
+.book button{
+    background-color: black;
+    color:white;
+}
+.pop-btn{
+    border-radius: 100%;
+    padding:30px;
+    font-size: small;
+    border:none;
+    background-color: palevioletred;
+    color:black;
+    position:fixed;
+    right:20px;
+    bottom:20px;
+    z-index: 2;
+}
+.hid{
+    background-color: black;
+    opacity:0.8;
+    width: 100%;
+    height:100%;
+    margin:0px;
+    padding:0px;
+    position: absolute;
+    top: 0px;
+    left: 0px;
+    z-index: 3;
+    display: none;
+}
+.popbox{
+    background-color: palevioletred;
+    position: absolute;
+    top:20%;
+    left: 35%;
+    height: fit-content;
+    width:fit-content;
+    color: black;
+    padding:60px;
+    border-radius: 5px;
+    text-align: center;
+    z-index: 4;
+    border-color: black;
+    border-width: 2px;
+    border-style: solid;
+    display: none;
+}
+.popbox button{
+    margin-top: 20px;
+    background-color: black;
+    color: whitesmoke;
+    font-size: larger;
+}
+.popbox input{
+    background-color:transparent;
+    color: black;
+}
+.popbox ::placeholder{
+    color: black;
+}
+.seruda{
+    width:30%;
+    background-color: palevioletred;
+    color:black;
+    border-radius: 30px;
+    padding-left: 15px;
+    margin: 30px;
+    padding-bottom: 10px;
+    z-index: 1;
+    display: inline-block;
+
+}
+.seruda h2{
+    color:black;
+}
+.seruda button{
+    background-color: black;
+    color:white;
+}
